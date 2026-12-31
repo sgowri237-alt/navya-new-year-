@@ -1,0 +1,1 @@
+Upload the eight supplied WebP photos into this folder with their original filenames: 35786.webp through 35793.webp. The website uses these files for its soft cross-fading background and gallery.
